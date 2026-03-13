@@ -1,7 +1,6 @@
 
-Need Statement
+Need Statement-3D Scanning Machine
 --
-3D Scanning Machine
 
 1.1 Problem Definition – Objective
 --
