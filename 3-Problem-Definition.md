@@ -465,16 +465,16 @@ Sl.no | Observation from surveys | Requirements
 
 </html>
 
-PROBLEM DEFINITION VERSION 1.1
+Problem definition version 1.1
 --
 
 Design a 3D scanning machine capable of accurately scanning small and medium mechanical components and generating usable digital 3D models.
 
-PROBLEM DEFINITION VERSION 1.2
+Problem definition version 1.2
 --
 Design a portable 3D scanning machine capable of scanning small and medium mechanical components with an accuracy of about 0.05–0.1 mm and completing each scan within a few minutes. The system should generate standard formats such as STL, STEP, and IGES compatible with CAD software like SolidWorks and AutoCAD. The design must satisfy constraints such as portability, safety, low maintenance cost, and a service life of about 5–7 years with data storage for 3–5 years.
 
-PROBLEM DEFINITION VERSION 1.3
+Problem definition version 1.3
 --
 
 Design a portable 3D scanning machine capable of accurately scanning small and medium mechanical components with an accuracy of 0.05–0.1 mm and completing each scan within a few minutes. The system should provide real-time feedback, generate standard output formats such as STL, STEP, and IGES, and integrate with CAD software like SolidWorks and AutoCAD. The design must meet constraints including portability, safety standards, low maintenance cost, data storage for 3–5 years, and a service life of 5–7 years, while performing functions such as capturing object geometry, processing scan data, generating 3D models, storing scanned data, and enabling integration with CAD and future automation systems.
